@@ -15,7 +15,7 @@ Mathematics–Computer Science and Chemistry, UC San Diego
 
 ## About
 
-I am an undergraduate at **UC San Diego** working where *quantum computing* meets *computational chemistry*. I build agentic systems that automate chemistry research, and generative models for quantum algorithms.
+I am an undergraduate at **UC San Diego** working where *quantum computing* meets *computational chemistry*. I build agentic systems that automate chemistry research, and generative models for quantum algorithms. I am also Vice President of Quantum Computing at UCSD and Lead Organizer of Qiskit Fall Fest 2026 @ UCSD.
 
 ## Selected work
 
@@ -24,6 +24,11 @@ I am an undergraduate at **UC San Diego** working where *quantum computing* meet
 3. **Agentic QUBO formulation for reaction-condition optimization**, an LLM agent pipeline that turns a chemistry problem into an optimization model, built at Vernus AI. Submitted to NVIDIA GTC 2027.
 
 [All research and experience](research.md)
+
+## Leadership
+
+- Vice President, Quantum Computing at UCSD
+- Lead Organizer, [Qiskit Fall Fest 2026 @ UCSD](https://qc-sd.github.io/Qiskit-Fall-Fest-Website/)
 
 ## Honors
 
