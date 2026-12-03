@@ -1,4 +1,4 @@
-# Hi, I'm Minnie! 👋
+# Hi, I'm Minnie! 
 
 I'm a **Math-CS** major with a *Chemistry minor* at UCSD, working on
 quantum computing and computational chemistry.
