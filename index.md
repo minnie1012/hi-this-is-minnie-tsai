@@ -3,7 +3,7 @@
 I'm a **Math-CS** major with a *Chemistry minor* at UCSD, working on
 quantum computing and computational chemistry.
 
-![me playing flute](./images/flute.jpg)
+![me playing flute](./images/photo-flute.jpg)
 
 ## Pages
 - [My Research](research.md)
