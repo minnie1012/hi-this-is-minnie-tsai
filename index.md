@@ -17,13 +17,11 @@ Mathematics–Computer Science and Chemistry, UC San Diego
 
 I am an undergraduate at **UC San Diego** working where *quantum computing* meets *computational chemistry*. I build agentic systems that automate chemistry research, and generative models for quantum algorithms.
 
-> Currently extending a quantum molecular generation framework to fragment-based generation.
-
 ## Selected work
 
 1. **ChemMate**, an autonomous agentic workflow for computational chemistry research. [Preprint](https://doi.org/10.26434/chemrxiv.15006055/v1)
 2. **GQKAE**, a Generative Quantum-inspired Kolmogorov-Arnold Eigensolver, accepted to IEEE Quantum Week 2026. [arXiv](https://arxiv.org/abs/2605.04604)
-3. **Quantum portfolio optimization**, benchmarking QAOA and CVaR-VQE against classical solvers on real price data.
+3. **Agentic QUBO formulation for reaction-condition optimization**, an LLM agent pipeline that turns a chemistry problem into an optimization model, built at Vernus AI. Submitted to NVIDIA GTC 2027.
 
 [All research and experience](research.md)
 
