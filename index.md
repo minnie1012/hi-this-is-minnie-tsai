@@ -33,7 +33,8 @@ I am an undergraduate at **UC San Diego** working where *quantum computing* meet
 ## Honors
 
 - Gold Medal, International Junior Science Olympiad (2021)
-- Top 5 Finalist, International Chemistry Olympiad National Training Camp (2024)
+- Top 5 Finalist, International Chemistry Olympiad National Training Camp (2024,2025)
+- Top 30 Finalist, European Girls' Mathematical Olympiad National Training Camp (2024)
 - Second Prize, UCSD Biophysics and Active Matter Hackathon
 - Second Prize, UCSD Life Science Hackathon
 
